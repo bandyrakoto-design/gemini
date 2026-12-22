@@ -1,0 +1,86 @@
+{
+  "pizzas": [
+    {
+      "id": "margherita",
+      "nom": "Margherita",
+      "prix": 18000,
+      "ingredients": "Sauce tomate, mozzarella, basilic frais",
+      "image": "assets/margherita.webp"
+    },
+    {
+      "id": "reine",
+      "nom": "Reine",
+      "prix": 22000,
+      "ingredients": "Sauce tomate, mozzarella, jambon, champignons",
+      "image": "assets/reine.webp"
+    },
+    {
+      "id": "pepperoni",
+      "nom": "Pepperoni",
+      "prix": 24000,
+      "ingredients": "Sauce tomate, mozzarella, pepperoni croustillant",
+      "image": "assets/pepperoni.webp"
+    },
+    {
+      "id": "quatre-fromages",
+      "nom": "Quatre Fromages",
+      "prix": 25000,
+      "ingredients": "Mozzarella, emmental, gorgonzola, parmesan",
+      "image": "assets/quatre-fromages.webp"
+    },
+    {
+      "id": "calzone",
+      "nom": "Calzone",
+      "prix": 24000,
+      "ingredients": "Pizza chausson : tomate, jambon, champignons, œuf, fromage",
+      "image": "assets/calzone.webp"
+    },
+    {
+      "id": "hawaienne",
+      "nom": "Hawaïenne",
+      "prix": 22000,
+      "ingredients": "Sauce tomate, mozzarella, jambon, ananas",
+      "image": "assets/hawaienne.webp"
+    },
+    {
+      "id": "poulet-bbq",
+      "nom": "Poulet BBQ",
+      "prix": 25000,
+      "ingredients": "Poulet mariné, sauce barbecue, oignons rouges, mozzarella",
+      "image": "assets/poulet-bbq.webp"
+    },
+    {
+      "id": "vegetarienne",
+      "nom": "Végétarienne",
+      "prix": 20000,
+      "ingredients": "Poivrons, champignons, olives noires, oignons, tomates",
+      "image": "assets/vegetarienne.webp"
+    },
+    {
+      "id": "fruits-de-mer",
+      "nom": "Fruits de Mer",
+      "prix": 28000,
+      "ingredients": "Crevettes, calamars, ail, persil, mozzarella",
+      "image": "assets/fruits-de-mer.webp"
+    },
+    {
+      "id": "orientale",
+      "nom": "Orientale",
+      "prix": 24000,
+      "ingredients": "Merguez, poivrons, oignons, œuf, épices douces",
+      "image": "assets/orientale.webp"
+    }
+  ],
+  "avis": [
+    {
+      "note": "5/5",
+      "texte": "Pâte fine incroyable et livraison rapide",
+      "auteur": "Client Tana"
+    },
+    {
+      "note": "5/5",
+      "texte": "Meilleur rapport qualité-prix du quartier",
+      "auteur": "Client Antananarivo"
+    }
+  ]
+}
