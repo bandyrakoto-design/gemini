@@ -8,7 +8,7 @@
   --accent: #d4af37;       /* Doré (boutons et accents) */
   --accent-hover: #b8962e; /* Doré un peu plus foncé au survol */
   --border: #244f43;       /* Bordure vert sapin douce */
-  --radius: 999px;
+  --radius: 4px;
   --max-w: 1120px;
 }
 
