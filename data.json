@@ -3,7 +3,7 @@
     {
       "id": "margherita",
       "nom": "Margherita",
-      "prix": 18000,
+      "prix": 20000,
       "ingredients": "Sauce tomate, mozzarella, basilic frais",
       "image": "assets/margherita.webp"
     },
