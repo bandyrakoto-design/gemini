@@ -3,141 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Antananarivo Pizza — Pizzeria artisanale à Antananarivo</title>
+  <title>Tana Pizza — Feu de bois à Antananarivo</title>
   <meta name="description" content="Pizzas cuites au feu de bois, pâte fine maison, livrées chaudes à Tana. Carte de 10 pizzas, retrait sur place et commande rapide par e-mail.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#hero">Tana Pizza</a>
+    <div class="brand-wrap">
+      <a class="brand" href="#hero">Tana Pizza</a>
+      <span class="brand-meta">Feu de bois · Tana</span>
+    </div>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="#carte">Carte</a>
-      <a href="#avis">Avis</a>
+      <a href="#carte">La carte</a>
+      <a href="#avis">Retours</a>
       <a href="#infos">Infos</a>
       <a class="btn btn-sm" href="#commande">Commander</a>
     </nav>
   </header>
 
   <main>
-    <!-- 1. Hero -->
-    <section id="hero" class="hero">
+    <!-- 1. Hero éditorial avec repère chiffré intégré -->
+    <section id="hero" class="hero hero-editorial">
       <div class="hero-content">
-        <p class="eyebrow">Antananarivo, Madagascar</p>
-        <h1>Pizzas cuites au feu de bois, pâte fine maison, livrées chaudes à Tana.</h1>
-        <p class="hero-sub">À emporter ou en livraison au centre de Tana. Commande simple en quelques clics.</p>
-        <a class="btn btn-primary" href="#commande">Commander</a>
+        <p class="eyebrow">Antananarivo · Pâte fine maison</p>
+        <h1>Des pizzas au feu de bois qui arrivent encore croustillantes.</h1>
+        <p class="hero-sub">Retrait au fournil ou livraison au centre de Tana. Tu choisis, tu valides, on enfourne.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#commande">Passer commande</a>
+          <a class="hero-link" href="#carte">Voir les 10 recettes</a>
+        </div>
+        <p class="stat hero-stat">+1 200 pizzas sorties du four cette année</p>
       </div>
-      <div class="hero-media">
+      <figure class="hero-media">
         <img src="assets/hero-pizza.webp" alt="Pizza artisanale Tana Pizza cuite au feu de bois">
-      </div>
+        <figcaption>Cuites à la commande, mar–dim · 11h30–21h30</figcaption>
+      </figure>
     </section>
 
-    <!-- 2. Carte des 10 pizzas -->
+    <!-- 2. Carte dynamique (hydratée par script.js / data.json) -->
     <section id="carte" class="section">
-      <div class="section-head">
-        <h2>La Carte</h2>
-        <p>10 recettes préparées à la commande, pâte fine maison.</p>
+      <div class="section-head section-head-inline">
+        <div>
+          <p class="eyebrow">Menu du jour</p>
+          <h2>La Carte</h2>
+        </div>
+        <p>10 recettes de base, pâte fine reposée maison.</p>
       </div>
       <div id="pizza-grid" class="pizza-grid" aria-live="polite">
         <p class="loading-msg">Chargement de la carte...</p>
       </div>
     </section>
 
-    <!-- 3. Preuve sociale -->
-    <section id="avis" class="section section-alt">
-      <div class="proof-box reveal">
-        <p class="stat">+1 200 pizzas livrées cette année</p>
+    <!-- 3. Retours clients en ruban sobre -->
+    <section id="avis" class="section section-alt section-reviews">
+      <div class="reviews-strip reveal">
+        <div class="reviews-intro">
+          <p class="eyebrow">Ce qu'on entend</p>
+          <h2>Deux mots du quartier</h2>
+        </div>
         <div class="reviews-grid">
           <article class="review-card">
             <p class="stars" aria-label="5 sur 5">★★★★★</p>
-            <h3>« Pâte fine incroyable et livraison rapide »</h3>
-            <p class="review-meta">5/5 — Client Antananarivo</p>
+            <h3>« Pâte fine qui ne détrempe pas, même en livraison. »</h3>
+            <p class="review-meta">Nantenaina — Analakely</p>
           </article>
           <article class="review-card">
             <p class="stars" aria-label="5 sur 5">★★★★★</p>
-            <h3>« Meilleur rapport qualité-prix du quartier »</h3>
-            <p class="review-meta">5/5 — Client Tana</p>
+            <h3>« Prix réguliers, portions honnêtes, on revient. »</h3>
+            <p class="review-meta">Hery — Antananarivo</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. Horaires & Infos pratiques -->
-    <section id="infos" class="section">
-      <div class="section-head">
-        <h2>Horaires &amp; Infos pratiques</h2>
-      </div>
-      <div class="info-grid reveal">
-        <article class="info-card">
-          <h3>Horaires</h3>
-          <p>Ouvert du mardi au dimanche, 11h30 – 21h30.</p>
-        </article>
-        <article class="info-card">
-          <h3>Livraison &amp; Retrait</h3>
-          <p>Livraison à Antananarivo centre et retrait sur place.</p>
-        </article>
-        <article class="info-card">
-          <h3>Coordonnées</h3>
-          <p>E-mail : <a href="mailto:bandyrakoto@gmail.com">bandyrakoto@gmail.com</a><br>Ville : Antananarivo</p>
-        </article>
-      </div>
-    </section>
+    <!-- 4 & 5. Infos pratiques + Commande regroupées en bloc asymétrique -->
+    <section id="commande" class="section section-order-layout">
+      <aside id="infos" class="info-column reveal" aria-label="Horaires et coordonnées">
+        <p class="eyebrow">Pratique</p>
+        <h2>Infos &amp; passage</h2>
+        <div class="info-grid info-stack">
+          <article class="info-card">
+            <h3>Horaires</h3>
+            <p>Mardi au dimanche, 11h30 – 21h30 (fermé le lundi).</p>
+          </article>
+          <article class="info-card">
+            <h3>Livraison &amp; retrait</h3>
+            <p>Centre d'Antananarivo en livraison, ou retrait direct sur place.</p>
+          </article>
+          <article class="info-card">
+            <h3>Contact direct</h3>
+            <p>E-mail : <a href="mailto:bandyrakoto@gmail.com">bandyrakoto@gmail.com</a><br>Ville : Antananarivo</p>
+          </article>
+        </div>
+      </aside>
 
-    <!-- 5. Contact / Commande rapide -->
-    <section id="commande" class="section section-alt">
-      <div class="section-head">
-        <h2>Commande rapide</h2>
-        <p>Choisissez votre pizza, indiquez votre adresse ou retrait, puis ouvrez votre e-mail pré-rempli.</p>
-      </div>
-      <form id="order-form" class="order-form reveal">
-        <div class="form-row">
-          <label for="pizza-select">Pizza</label>
-          <select id="pizza-select" name="pizza" required>
-            <option value="Margherita (18 000 Ar)">Margherita — 18 000 Ar</option>
-            <option value="Reine (22 000 Ar)">Reine — 22 000 Ar</option>
-            <option value="Pepperoni (24 000 Ar)">Pepperoni — 24 000 Ar</option>
-            <option value="Quatre Fromages (25 000 Ar)">Quatre Fromages — 25 000 Ar</option>
-            <option value="Calzone (24 000 Ar)">Calzone — 24 000 Ar</option>
-            <option value="Hawaïenne (22 000 Ar)">Hawaïenne — 22 000 Ar</option>
-            <option value="Poulet BBQ (25 000 Ar)">Poulet BBQ — 25 000 Ar</option>
-            <option value="Végétarienne (20 000 Ar)">Végétarienne — 20 000 Ar</option>
-            <option value="Fruits de Mer (28 000 Ar)">Fruits de Mer — 28 000 Ar</option>
-            <option value="Orientale (24 000 Ar)">Orientale — 24 000 Ar</option>
-          </select>
+      <div class="order-column">
+        <div class="section-head">
+          <p class="eyebrow">Sans panier complexe</p>
+          <h2>Commande rapide</h2>
+          <p>Sélectionne ta pizza et ton mode : ton brouillon e-mail s'ouvre prêt à partir.</p>
         </div>
 
-        <div class="form-row-2">
+        <form id="order-form" class="order-form reveal">
           <div class="form-row">
-            <label for="quantity">Quantité</label>
-            <input id="quantity" name="quantity" type="number" min="1" max="30" value="1" required>
-          </div>
-          <div class="form-row">
-            <label for="mode">Mode</label>
-            <select id="mode" name="mode" required>
-              <option value="Livraison (Antananarivo centre)">Livraison (Antananarivo centre)</option>
-              <option value="Retrait sur place">Retrait sur place</option>
+            <label for="pizza-select">Pizza</label>
+            <select id="pizza-select" name="pizza" required>
+              <option value="Margherita (18 000 Ar)">Margherita — 18 000 Ar</option>
+              <option value="Reine (22 000 Ar)">Reine — 22 000 Ar</option>
+              <option value="Pepperoni (24 000 Ar)">Pepperoni — 24 000 Ar</option>
+              <option value="Quatre Fromages (25 000 Ar)">Quatre Fromages — 25 000 Ar</option>
+              <option value="Calzone (24 000 Ar)">Calzone — 24 000 Ar</option>
+              <option value="Hawaïenne (22 000 Ar)">Hawaïenne — 22 000 Ar</option>
+              <option value="Poulet BBQ (25 000 Ar)">Poulet BBQ — 25 000 Ar</option>
+              <option value="Végétarienne (20 000 Ar)">Végétarienne — 20 000 Ar</option>
+              <option value="Fruits de Mer (28 000 Ar)">Fruits de Mer — 28 000 Ar</option>
+              <option value="Orientale (24 000 Ar)">Orientale — 24 000 Ar</option>
             </select>
           </div>
-        </div>
 
-        <div class="form-row">
-          <label for="client-name">Votre nom</label>
-          <input id="client-name" name="name" type="text" placeholder="Ex. Rado" required>
-        </div>
+          <div class="form-row-2">
+            <div class="form-row">
+              <label for="quantity">Quantité</label>
+              <input id="quantity" name="quantity" type="number" min="1" max="30" value="1" required>
+            </div>
+            <div class="form-row">
+              <label for="mode">Mode</label>
+              <select id="mode" name="mode" required>
+                <option value="Livraison (Antananarivo centre)">Livraison (Antananarivo centre)</option>
+                <option value="Retrait sur place">Retrait sur place</option>
+              </select>
+            </div>
+          </div>
 
-        <div class="form-row">
-          <label for="client-address">Adresse / Quartier ou remarque</label>
-          <textarea id="client-address" name="address" rows="3" placeholder="Ex. Analakely, près de... ou heure de retrait"></textarea>
-        </div>
+          <div class="form-row">
+            <label for="client-name">Votre nom</label>
+            <input id="client-name" name="name" type="text" placeholder="Ex. Rado" required>
+          </div>
 
-        <button type="submit" class="btn btn-primary btn-full">Envoyer la commande par e-mail</button>
-        <p class="form-note">Confirmation rapide par e-mail avant préparation.</p>
-      </form>
+          <div class="form-row">
+            <label for="client-address">Adresse / Quartier ou remarque</label>
+            <textarea id="client-address" name="address" rows="3" placeholder="Ex. Analakely, repère ou heure de retrait souhaitée"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Préparer la commande par e-mail</button>
+          <p class="form-note">On confirme par e-mail avant de lancer la cuisson.</p>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p><strong>Tana Pizza</strong> — E-mail : bandyrakoto@gmail.com | Ville : Antananarivo</p>
+    <p><strong>Tana Pizza</strong> — <a href="mailto:bandyrakoto@gmail.com">bandyrakoto@gmail.com</a> · Antananarivo</p>
   </footer>
 
   <script src="script.js" defer></script>
