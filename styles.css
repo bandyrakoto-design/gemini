@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&display=swap');
 :root {
   --bg: #121212;
   --bg-elev: #1c1c1c;
@@ -23,7 +24,14 @@ html {
 
 body {
   margin: 0;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  body {
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Fraunces", serif;
+}
+
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.55;
